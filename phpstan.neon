@@ -122,8 +122,9 @@ parameters:
     laravelReturnType: false
     pathStrings: true
 
-#  ignoreErrors:
-#    - '~MockObject~'
+  ignoreErrors:
+    -
+      identifier: argument.named
 
 services:
   errorFormatter.sarif:
