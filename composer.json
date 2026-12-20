@@ -26,6 +26,7 @@
     "ergebnis/composer-normalize": "^2.59.0",
     "infection/infection": "^0.35.15",
     "jbelien/phpstan-sarif-formatter": "^1.2.0",
+    "mikey179/vfsstream": "^1.6.13",
     "mimmi20/coding-standard": "^8.0.36",
     "phpstan/extension-installer": "^1.4.4",
     "phpstan/phpstan": "^2.4.0",
