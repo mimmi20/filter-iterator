@@ -47,7 +47,7 @@
 
     <testsuites>
         <testsuite name="UnitTests">
-            <directory>tests/DetectorTest/</directory>
+            <directory>tests/</directory>
         </testsuite>
     </testsuites>
 
